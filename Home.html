@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Childhood Network</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #ffffff;
+        }
+
+        /* Navbar Header */
+        .header {
+            width: 100%;
+            height: 95px; /* Logo height 79px tai balanced height */
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            width: 100%;
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+        }
+
+        /* Logo Size: W114 H79 */
+        .logo img {
+            width: 114px;
+            height: 79px;
+            display: block;
+            object-fit: contain;
+        }
+
+        /* Login Button Size: W123 H36 */
+        .login-btn {
+            width: 123px;
+            height: 36px;
+            background-color: #FF4D61;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px; /* Capsule shape */
+            font-size: 15px; /* Box choto hoyay font ektu adjust kora hoyeche */
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .login-btn:hover {
+            background-color: #e6394d;
+            box-shadow: 0 3px 8px rgba(255, 77, 97, 0.2);
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .header { height: 80px; }
+            .logo img { width: 90px; height: 62px; }
+            .login-btn { width: 100px; height: 32px; font-size: 14px; }
+            .nav-container { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="Group 481558 (2).png" alt="SCN Logo">
+            </div>
+
+            <div class="nav-right">
+                <a href="#" class="login-btn">লগ ইন</a>
+            </div>
+        </div>
+    </header>
+
+</body>
+</html>
